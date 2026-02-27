@@ -1,0 +1,25 @@
+name: reader_engine
+description: "A high-performance reader engine with O(log N) item jumps, three-tier height estimation, and zero-jank scroll compensation."
+version: 1.0.0+1
+homepage: https://github.com/user/reader_engine
+repository: https://github.com/user/reader_engine
+issue_tracker: https://github.com/user/reader_engine/issues
+
+topics:
+  - scroll
+  - reader
+  - performance
+  - data-structures
+
+environment:
+  sdk: ^3.9.2
+  flutter: ">=1.17.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
