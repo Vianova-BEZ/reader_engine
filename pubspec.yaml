@@ -1,9 +1,9 @@
 name: reader_engine
 description: "A high-performance reader engine with O(log N) item jumps, three-tier height estimation, and zero-jank scroll compensation."
-version: 1.0.0+1
-homepage: https://github.com/user/reader_engine
-repository: https://github.com/user/reader_engine
-issue_tracker: https://github.com/user/reader_engine/issues
+version: 1.0.0
+homepage: https://github.com/dev-altern/reader_engine
+repository: https://github.com/dev-altern/reader_engine
+issue_tracker: https://github.com/dev-altern/reader_engine/issues
 
 topics:
   - scroll

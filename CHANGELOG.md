@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.0+1
+## 1.0.0
 
 * Initial release.
 * Fenwick tree-backed two-level height index with O(log N) prefix sums and reverse lookups.
